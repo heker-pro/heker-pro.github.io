@@ -22,7 +22,7 @@ PHP akan mengubah menjadi sebuah token, dan token ini yang di identifikasi agar 
 
 [refrensinya ada disini ya](https://php.github.io/php-src/introduction/high-level-overview.html?utm_source=chatgpt.com)
 
-- source_code 
+- source_code :
 - |> tokenizer -- tokens
 - |> parser -- ast 
 - |> compiler -- opcodes 
