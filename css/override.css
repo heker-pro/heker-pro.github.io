@@ -43,3 +43,307 @@ hr {
   font-size: 2.5em;
   opacity: 0.3;
 }
+
+
+
+/* =================================
+   HEKER PRO - DARK RESEARCH THEME
+   ================================= */
+
+:root {
+  color-scheme: dark;
+
+  --bg: #0b0f14;
+  --surface: #111820;
+  --border: #26313b;
+  --text: #d6dee8;
+  --muted: #8996a5;
+  --accent: #8bcf9b;
+  --link: #79b8ff;
+}
+
+/* Base */
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+body {
+  line-height: 1.8;
+}
+
+/* Header */
+
+.site-header,
+.site-footer {
+  background-color: var(--bg);
+  border-color: var(--border);
+}
+
+.site-title,
+.site-title:visited {
+  color: var(--text);
+}
+
+.site-nav .page-link {
+  color: var(--muted);
+}
+
+.site-nav .page-link:hover {
+  color: var(--accent);
+}
+
+/* Main content */
+
+.page-content {
+  background-color: var(--bg);
+}
+
+.post-title,
+.post-content h1,
+.post-content h2,
+.post-content h3,
+.post-content h4,
+.page-content h1,
+.page-content h2,
+.page-content h3 {
+  color: var(--text);
+}
+
+.post-meta,
+.post-description {
+  color: var(--muted);
+}
+
+/* Links */
+
+a,
+a:visited {
+  color: var(--link);
+}
+
+a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* Tables */
+
+table {
+  background-color: var(--bg);
+  border-color: var(--border);
+}
+
+th,
+td {
+  color: #ffffff !important;
+  border-color: var(--border);
+}
+
+th {
+  background-color: var(--surface);
+}
+
+td {
+  background-color: var(--bg);
+}
+
+/* Separators */
+
+hr {
+  border-color: var(--border);
+}
+
+/* Code */
+
+pre,
+code {
+  background-color: var(--surface);
+  color: var(--accent);
+  border-color: var(--border);
+}
+
+pre {
+  border-radius: 5px;
+  padding: 16px;
+}
+
+/* Blockquote */
+
+blockquote {
+  color: var(--muted);
+  border-left-color: var(--accent);
+  background-color: var(--surface);
+}
+
+/* Post navigation */
+
+.post_navi .post_navi-item {
+  color: var(--text) !important;
+}
+
+.post_navi-label {
+  color: var(--muted);
+}
+
+/* Post list */
+
+.post-list > li {
+  border-color: var(--border);
+}
+
+.post-link {
+  color: var(--text);
+}
+
+/* Footer */
+
+.footer-col-wrapper {
+  color: var(--muted);
+}
+
+
+/* Inline code */
+p code,
+li code,
+td code {
+  color: #a8cfae !important;
+  background-color: #18221e !important;
+  border: 1px solid #293a30;
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+
+/* Highlight.js base */
+.hljs {
+  background: #111820 !important;
+  color: #b8c4d0 !important;
+}
+
+/* Syntax colors */
+.hljs-comment,
+.hljs-quote {
+  color: #687887 !important;
+  font-style: italic;
+}
+
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-literal {
+  color: #c792ea !important;
+}
+
+.hljs-string,
+.hljs-doctag,
+.hljs-regexp {
+  color: #a8cfae !important;
+}
+
+.hljs-number,
+.hljs-symbol,
+.hljs-bullet {
+  color: #e5b77d !important;
+}
+
+.hljs-title,
+.hljs-function,
+.hljs-section {
+  color: #82b6e8 !important;
+}
+
+.hljs-built_in,
+.hljs-type {
+  color: #e0a6a6 !important;
+}
+
+.hljs-attr,
+.hljs-attribute,
+.hljs-variable {
+  color: #d6b982 !important;
+}
+
+.hljs-meta {
+  color: #8996a5 !important;
+}
+
+.hljs-operator,
+.hljs-punctuation {
+  color: #aab6c2 !important;
+}
+
+/* Code block border */
+div.highlight,
+pre {
+  border: 1px solid #26313b;
+  border-radius: 6px;
+}
+
+.highlight {
+  background: #111820;
+  color: #b8c4d0;
+  border: 1px solid #26313b;
+  border-radius: 6px;
+}
+
+.highlight pre {
+  background: transparent;
+  color: inherit;
+}
+
+/* Comments */
+.highlight .c,
+.highlight .c1,
+.highlight .cm {
+  color: #687887;
+  font-style: italic;
+}
+
+/* Keywords */
+.highlight .k,
+.highlight .kd,
+.highlight .kn {
+  color: #c792ea;
+}
+
+/* Strings */
+.highlight .s,
+.highlight .s1,
+.highlight .s2 {
+  color: #a8cfae;
+}
+
+/* Numbers */
+.highlight .mi,
+.highlight .mf {
+  color: #e5b77d;
+}
+
+/* Functions */
+.highlight .nf {
+  color: #82b6e8;
+}
+
+/* Variables */
+.highlight .nv {
+  color: #d6b982;
+}
+
+/* Classes and types */
+.highlight .nc,
+.highlight .kt {
+  color: #e0a6a6;
+}
+
+/* Operators */
+.highlight .o,
+.highlight .p {
+  color: #aab6c2;
+}
+
+/* Names and constants */
+.highlight .no,
+.highlight .na {
+  color: #79b8ff;
+}
