@@ -1,5 +1,2 @@
-Here you can say lots of fun things about your site.
-
-Maybe say a some things about yourself.
-
-Or maybe what you plan to blog about.
+### Tidak ada yang istimewa...
+Blog ini berisi dokumentasi dan catatan pribadi mengenai pengalaman belajar dan dokumentasi riset terkait cyber security. Saya bukan orang yang ahli dan expert di bidang security ini tapi saya berusaha untuk menjadi lebih baik dan terus penasaran akan hal hal diluar batas dari kemampuan yang saya miliki, selain itu saya juga suka dengan filsafat dan banyak mempertanyakan makna dari kehidupan. Semoga kita semua terus menjadi pembelajar sampai akhir hayat :)
