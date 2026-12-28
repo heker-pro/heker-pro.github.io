@@ -27,6 +27,7 @@ PHP akan mengubah menjadi sebuah token, dan token ini yang di identifikasi agar 
 - |> parser -- ast 
 - |> compiler -- opcodes 
 - |> interpreter
+
 #### Tokenizer 
 
 Pada intruksi add diatas, php akan mengubah bentuk code ke suatu token seperti ini 
